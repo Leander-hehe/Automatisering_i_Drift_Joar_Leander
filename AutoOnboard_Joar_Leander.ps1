@@ -54,4 +54,4 @@ foreach (
 
 }
 
-New-Item -Path "c:\Bedrift\Skript" -ItemType File -Name "OnboardLog_$(Get-Date -Format "yyyy-MM-dd_HHmmss").txt" -Value $report
+Add-Content -Path "c:\Bedrift\Skript\OnboardLog.txt" -Value $report
