@@ -1,0 +1,378 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261215092434
+Username: Win11-KlientA60\ElevA60
+RunAs User: Win11-KlientA60\ElevA60
+Configuration Name: 
+Machine: WIN11-KLIENTA60 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 5356
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Bedrift\Skript\LabLogg_Joar_Leander.txt
+PS C:\Bedrift\Skript> Import-Csv .\nyansatte.csv
+
+Navn        Brukernavn   Avdeling         Rolle
+----        ----------   --------         -----
+Admin       Admin        Admin            Admin
+John        Silverfinger Upper Management Employee
+John Zorn   JZ           Entertainment    Employee
+Tim         Timmy        Accounting       Employee
+Tim Sweeney Satan        Hell             Employee
+
+
+PS C:\Bedrift\Skript> $nyansatte = Import-Csv .\nyansatte.csv
+PS C:\Bedrift\Skript> foreach ($ansatte in $nyansatte) {echo $ansatte}
+
+Navn        Brukernavn   Avdeling         Rolle
+----        ----------   --------         -----
+Admin       Admin        Admin            Admin
+John        Silverfinger Upper Management Employee
+John Zorn   JZ           Entertainment    Employee
+Tim         Timmy        Accounting       Employee
+Tim Sweeney Satan        Hell             Employee
+
+
+PS C:\Bedrift\Skript> foreach ($ansatte in $nyansatte) {echo $ansatte.Navn}
+Admin
+John
+John Zorn
+Tim
+Tim Sweeney
+PS C:\Bedrift\Skript> Get-LocalGroup "Test"
+Get-LocalGroup : Group Test was not found.
+At line:1 char:1
++ Get-LocalGroup "Test"
++ ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Test:String) [Get-LocalGroup], GroupNotFoundException
+    + FullyQualifiedErrorId : GroupNotFound,Microsoft.PowerShell.Commands.GetLocalGroupCommand
+Get-LocalGroup : Group Test was not found.
+At line:1 char:1
++ Get-LocalGroup "Test"
++ ~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Test:String) [Get-LocalGroup], GroupNotFoundException
+    + FullyQualifiedErrorId : GroupNotFound,Microsoft.PowerShell.Commands.GetLocalGroupCommand
+
+PS C:\Bedrift\Skript> Get-Help Get-LocalGroup 
+
+NAME
+    Get-LocalGroup
+
+SYNTAX
+    Get-LocalGroup [[-Name] <string[]>]  [<CommonParameters>]
+
+    Get-LocalGroup [[-SID] <SecurityIdentifier[]>]  [<CommonParameters>]
+
+
+ALIASES
+    glg
+
+
+REMARKS
+    Get-Help cannot find the Help files for this cmdlet on this computer. It is displaying only partial help.
+        -- To download and install Help files for the module that includes this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help Get-LocalGroup -Online" or
+           go to https://go.microsoft.com/fwlink/?LinkId=717974.
+
+
+
+PS C:\Bedrift\Skript> Get-LocalGroup -Name "Test"
+Get-LocalGroup : Group Test was not found.
+At line:1 char:1
++ Get-LocalGroup -Name "Test"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Test:String) [Get-LocalGroup], GroupNotFoundException
+    + FullyQualifiedErrorId : GroupNotFound,Microsoft.PowerShell.Commands.GetLocalGroupCommand
+Get-LocalGroup : Group Test was not found.
+At line:1 char:1
++ Get-LocalGroup -Name "Test"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Test:String) [Get-LocalGroup], GroupNotFoundException
+    + FullyQualifiedErrorId : GroupNotFound,Microsoft.PowerShell.Commands.GetLocalGroupCommand
+
+PS C:\Bedrift\Skript> Get-LocalUser -Name "Test"
+Get-LocalUser : User Test was not found.
+At line:1 char:1
++ Get-LocalUser -Name "Test"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Test:String) [Get-LocalUser], UserNotFoundException
+    + FullyQualifiedErrorId : UserNotFound,Microsoft.PowerShell.Commands.GetLocalUserCommand
+Get-LocalUser : User Test was not found.
+At line:1 char:1
++ Get-LocalUser -Name "Test"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Test:String) [Get-LocalUser], UserNotFoundException
+    + FullyQualifiedErrorId : UserNotFound,Microsoft.PowerShell.Commands.GetLocalUserCommand
+
+PS C:\Bedrift\Skript> Get-LocalUser -Name "ElevA"
+Get-LocalUser : User ElevA was not found.
+At line:1 char:1
++ Get-LocalUser -Name "ElevA"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (ElevA:String) [Get-LocalUser], UserNotFoundException
+    + FullyQualifiedErrorId : UserNotFound,Microsoft.PowerShell.Commands.GetLocalUserCommand
+Get-LocalUser : User ElevA was not found.
+At line:1 char:1
++ Get-LocalUser -Name "ElevA"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (ElevA:String) [Get-LocalUser], UserNotFoundException
+    + FullyQualifiedErrorId : UserNotFound,Microsoft.PowerShell.Commands.GetLocalUserCommand
+
+PS C:\Bedrift\Skript> Get-LocalUser -Name "ElevA60"
+
+Name    Enabled Description
+----    ------- -----------
+ElevA60 True
+
+
+PS C:\Bedrift\Skript> Get-LocalUser -Name "ElevA" -ErrorAction SilentlyContinue
+PS C:\Bedrift\Skript> Get-LocalUser -Name "ElevA60" -ErrorAction SilentlyContinue
+
+Name    Enabled Description
+----    ------- -----------
+ElevA60 True
+
+
+PS C:\Bedrift\Skript> (Get-LocalUser -Name "ElevA60" -ErrorAction SilentlyContinue).Enabled
+True
+PS C:\Bedrift\Skript> Get-Help New-LocalUser
+
+NAME
+    New-LocalUser
+
+SYNTAX
+    New-LocalUser [-Name] <string> -Password <securestring> [-AccountExpires <datetime>] [-AccountNeverExpires]
+    [-Description <string>] [-Disabled] [-FullName <string>] [-PasswordNeverExpires] [-UserMayNotChangePassword]
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
+
+    New-LocalUser [-Name] <string> -NoPassword [-AccountExpires <datetime>] [-AccountNeverExpires] [-Description
+    <string>] [-Disabled] [-FullName <string>] [-UserMayNotChangePassword] [-WhatIf] [-Confirm]  [<CommonParameters>]
+
+
+ALIASES
+    nlu
+
+
+REMARKS
+    Get-Help cannot find the Help files for this cmdlet on this computer. It is displaying only partial help.
+        -- To download and install Help files for the module that includes this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help New-LocalUser -Online" or
+           go to https://go.microsoft.com/fwlink/?LinkId=717981.
+
+
+
+PS C:\Bedrift\Skript> Get-Help ConvertTo-SecureString
+
+NAME
+    ConvertTo-SecureString
+
+SYNTAX
+    ConvertTo-SecureString [-String] <string> [[-SecureKey] <securestring>]  [<CommonParameters>]
+
+    ConvertTo-SecureString [-String] <string> [[-AsPlainText]] [[-Force]]  [<CommonParameters>]
+
+    ConvertTo-SecureString [-String] <string> [-Key <byte[]>]  [<CommonParameters>]
+
+
+ALIASES
+    None
+
+
+REMARKS
+    Get-Help cannot find the Help files for this cmdlet on this computer. It is displaying only partial help.
+        -- To download and install Help files for the module that includes this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help ConvertTo-SecureString -Online" or
+           go to https://go.microsoft.com/fwlink/?LinkID=113291.
+
+
+
+PS C:\Bedrift\Skript> ConvertTo-SecureString "Test"
+>> TerminatingError(ConvertTo-SecureString): "Input string was not in a correct format."
+ConvertTo-SecureString : Input string was not in a correct format.
+At line:1 char:1
++ ConvertTo-SecureString "Test"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [ConvertTo-SecureString], FormatException
+    + FullyQualifiedErrorId : System.FormatException,Microsoft.PowerShell.Commands.ConvertToSecureStringCommand
+ConvertTo-SecureString : Input string was not in a correct format.
+At line:1 char:1
++ ConvertTo-SecureString "Test"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [ConvertTo-SecureString], FormatException
+    + FullyQualifiedErrorId : System.FormatException,Microsoft.PowerShell.Commands.ConvertToSecureStringCommand
+
+PS C:\Bedrift\Skript> ConvertTo-SecureString -String "Test"
+>> TerminatingError(ConvertTo-SecureString): "Input string was not in a correct format."
+ConvertTo-SecureString : Input string was not in a correct format.
+At line:1 char:1
++ ConvertTo-SecureString -String "Test"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [ConvertTo-SecureString], FormatException
+    + FullyQualifiedErrorId : System.FormatException,Microsoft.PowerShell.Commands.ConvertToSecureStringCommand
+ConvertTo-SecureString : Input string was not in a correct format.
+At line:1 char:1
++ ConvertTo-SecureString -String "Test"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [ConvertTo-SecureString], FormatException
+    + FullyQualifiedErrorId : System.FormatException,Microsoft.PowerShell.Commands.ConvertToSecureStringCommand
+
+PS C:\Bedrift\Skript> ConvertTo-SecureString -String "Test" -AsPlainText
+ConvertTo-SecureString : The system cannot protect plain text input. To suppress this warning and convert the plain 
+text to a SecureString, reissue the command specifying the Force parameter. For more information ,type: get-help 
+ConvertTo-SecureString.
+At line:1 char:1
++ ConvertTo-SecureString -String "Test" -AsPlainText
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [ConvertTo-SecureString], ArgumentException
+    + FullyQualifiedErrorId : 
+ImportSecureString_ForceRequired,Microsoft.PowerShell.Commands.ConvertToSecureStringCommand
+ConvertTo-SecureString : The system cannot protect plain text input. To suppress this warning and convert the plain
+text to a SecureString, reissue the command specifying the Force parameter. For more information ,type: get-help
+ConvertTo-SecureString.
+At line:1 char:1
++ ConvertTo-SecureString -String "Test" -AsPlainText
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [ConvertTo-SecureString], ArgumentException
+    + FullyQualifiedErrorId : ImportSecureString_ForceRequired,Microsoft.PowerShell.Commands.ConvertToSecureStringComm
+   and
+
+PS C:\Bedrift\Skript> ConvertTo-SecureString -String "Test" -AsPlainText -Force
+System.Security.SecureString
+PS C:\Bedrift\Skript> Get-Help New-LocalUser
+
+NAME
+    New-LocalUser
+
+SYNTAX
+    New-LocalUser [-Name] <string> -Password <securestring> [-AccountExpires <datetime>] [-AccountNeverExpires]
+    [-Description <string>] [-Disabled] [-FullName <string>] [-PasswordNeverExpires] [-UserMayNotChangePassword]
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
+
+    New-LocalUser [-Name] <string> -NoPassword [-AccountExpires <datetime>] [-AccountNeverExpires] [-Description
+    <string>] [-Disabled] [-FullName <string>] [-UserMayNotChangePassword] [-WhatIf] [-Confirm]  [<CommonParameters>]
+
+
+ALIASES
+    nlu
+
+
+REMARKS
+    Get-Help cannot find the Help files for this cmdlet on this computer. It is displaying only partial help.
+        -- To download and install Help files for the module that includes this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help New-LocalUser -Online" or
+           go to https://go.microsoft.com/fwlink/?LinkId=717981.
+
+
+
+PS C:\Bedrift\Skript> Get-help New-LocalGroup
+
+NAME
+    New-LocalGroup
+
+SYNTAX
+    New-LocalGroup [-Name] <string> [-Description <string>] [-WhatIf] [-Confirm]  [<CommonParameters>]
+
+
+ALIASES
+    nlg
+
+
+REMARKS
+    Get-Help cannot find the Help files for this cmdlet on this computer. It is displaying only partial help.
+        -- To download and install Help files for the module that includes this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help New-LocalGroup -Online" or
+           go to https://go.microsoft.com/fwlink/?LinkId=717990.
+
+
+
+PS C:\Bedrift\Skript> Get-Help Add-LocalGroupMember
+
+NAME
+    Add-LocalGroupMember
+
+SYNTAX
+    Add-LocalGroupMember [-Group] <LocalGroup> [-Member] <LocalPrincipal[]> [-WhatIf] [-Confirm]  [<CommonParameters>]
+
+    Add-LocalGroupMember [-Name] <string> [-Member] <LocalPrincipal[]> [-WhatIf] [-Confirm]  [<CommonParameters>]
+
+    Add-LocalGroupMember [-SID] <SecurityIdentifier> [-Member] <LocalPrincipal[]> [-WhatIf] [-Confirm]
+    [<CommonParameters>]
+
+
+ALIASES
+    algm
+
+
+REMARKS
+    Get-Help cannot find the Help files for this cmdlet on this computer. It is displaying only partial help.
+        -- To download and install Help files for the module that includes this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help Add-LocalGroupMember -Online" or
+           go to https://go.microsoft.com/fwlink/?LinkId=717987.
+
+
+
+PS C:\Bedrift\Skript> Get-Help New-LocalUser
+
+NAME
+    New-LocalUser
+
+SYNTAX
+    New-LocalUser [-Name] <string> -Password <securestring> [-AccountExpires <datetime>] [-AccountNeverExpires]
+    [-Description <string>] [-Disabled] [-FullName <string>] [-PasswordNeverExpires] [-UserMayNotChangePassword]
+    [-WhatIf] [-Confirm]  [<CommonParameters>]
+
+    New-LocalUser [-Name] <string> -NoPassword [-AccountExpires <datetime>] [-AccountNeverExpires] [-Description
+    <string>] [-Disabled] [-FullName <string>] [-UserMayNotChangePassword] [-WhatIf] [-Confirm]  [<CommonParameters>]
+
+
+ALIASES
+    nlu
+
+
+REMARKS
+    Get-Help cannot find the Help files for this cmdlet on this computer. It is displaying only partial help.
+        -- To download and install Help files for the module that includes this cmdlet, use Update-Help.
+        -- To view the Help topic for this cmdlet online, type: "Get-Help New-LocalUser -Online" or
+           go to https://go.microsoft.com/fwlink/?LinkId=717981.
+
+
+
+PS C:\Bedrift\Skript> $user = New-LocalUser -Name "Test" -Password "Test"
+>> TerminatingError(New-LocalUser): "Cannot bind parameter 'Password'. Cannot convert the "Test" value of type "System.String" to type "System.Security.SecureString"."
+New-LocalUser : Cannot bind parameter 'Password'. Cannot convert the "Test" value of type "System.String" to type 
+"System.Security.SecureString".
+At line:1 char:46
++ $user = New-LocalUser -Name "Test" -Password "Test"
++                                              ~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-LocalUser], ParameterBindingException
+    + FullyQualifiedErrorId : CannotConvertArgumentNoMessage,Microsoft.PowerShell.Commands.NewLocalUserCommand
+New-LocalUser : Cannot bind parameter 'Password'. Cannot convert the "Test" value of type "System.String" to type
+"System.Security.SecureString".
+At line:1 char:46
++ $user = New-LocalUser -Name "Test" -Password "Test"
++                                              ~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [New-LocalUser], ParameterBindingException
+    + FullyQualifiedErrorId : CannotConvertArgumentNoMessage,Microsoft.PowerShell.Commands.NewLocalUserCommand
+
+PS C:\Bedrift\Skript> $password = ConvertTo-SecureString -string "Test" -AsPlainText -Force
+PS C:\Bedrift\Skript> $user = New-LocalUser -Name "Test" -Password $password
+New-LocalUser : Access denied.
+At line:1 char:9
++ $user = New-LocalUser -Name "Test" -Password $password
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (Test:LocalUser) [New-LocalUser], AccessDeniedException
+    + FullyQualifiedErrorId : AccessDenied,Microsoft.PowerShell.Commands.NewLocalUserCommand
+New-LocalUser : Access denied.
+At line:1 char:9
++ $user = New-LocalUser -Name "Test" -Password $password
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (Test:LocalUser) [New-LocalUser], AccessDeniedException
+    + FullyQualifiedErrorId : AccessDenied,Microsoft.PowerShell.Commands.NewLocalUserCommand
+

@@ -1,0 +1,761 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261215095621
+Username: Win11-KlientA60\ElevA60
+RunAs User: Win11-KlientA60\ElevA60
+Configuration Name: 
+Machine: WIN11-KLIENTA60 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 10532
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Bedrift\Skript\LabLogg_Joar_Leander2.txt
+PS C:\Bedrift\Skript> Get-Help Add-LocalGroupMember
+Do you want to run Update-Help?
+The Update-Help cmdlet downloads the most current Help files for Windows PowerShell modules, and installs them on your computer. For more information about the Update-Help cmdlet, see https:/go.microsoft.com/fwlink/?LinkId=210614.
+&Yes  &No  &Suspend
+Y
+Update-Help : Failed to update Help for the module(s) 'Microsoft.PowerShell.Host' with UI culture(s) {en-US} : There 
+are multiple root elements. Line 71, position 26.
+    + CategoryInfo          : InvalidOperation: (:) [Update-Help], Exception
+    + FullyQualifiedErrorId : UnknownErrorId,Microsoft.PowerShell.Commands.UpdateHelpCommand
+
+NAME
+    Add-LocalGroupMember
+
+SYNOPSIS
+    Adds members to a local group.
+
+
+SYNTAX
+    Add-LocalGroupMember [-Confirm <System.Management.Automation.SwitchParameter>] [-Group]
+    <Microsoft.PowerShell.Commands.LocalGroup> [-Member] <Microsoft.PowerShell.Commands.LocalPrincipal[]> [-WhatIf
+    <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+    Add-LocalGroupMember [-Confirm <System.Management.Automation.SwitchParameter>] [-Member]
+    <Microsoft.PowerShell.Commands.LocalPrincipal[]> [-Name] <System.String> [-WhatIf
+    <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+    Add-LocalGroupMember [-Confirm <System.Management.Automation.SwitchParameter>] [-Member]
+    <Microsoft.PowerShell.Commands.LocalPrincipal[]> [-SID] <System.Security.Principal.SecurityIdentifier> [-WhatIf
+    <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+
+DESCRIPTION
+    The `Add-LocalGroupMember` cmdlet adds users or groups to a local security group. All the rights and permissions
+    that are assigned to a group are assigned to all members of that group.
+
+    Members of the Administrators group on a local computer have Full Control permissions on that computer. Limit the
+    number of users in the Administrators group.
+
+    If the computer is joined to a domain, you can add user accounts, computer accounts, and group accounts from that
+    domain and from trusted domains to a local group.
+
+    > [!NOTE] > If the computer is joined to a domain and you try to add a local user that has the same name as a >
+    member of the domain it adds the domain member.
+
+
+RELATED LINKS
+    Online Version https://learn.microsoft.com/powershell/module/microsoft.powershell.localaccounts/add-localgroupmembe
+    r?view=powershell-5.1&WT.mc_id=ps-gethelp
+    Get-LocalGroupMember Get-LocalGroupMember.md
+    New-LocalGroup New-LocalGroup.md
+    Remove-LocalGroupMember Remove-LocalGroupMember.md
+
+REMARKS
+    To see the examples, type: "get-help Add-LocalGroupMember -examples".
+    For more information, type: "get-help Add-LocalGroupMember -detailed".
+    For technical information, type: "get-help Add-LocalGroupMember -full".
+    For online help, type: "get-help Add-LocalGroupMember -online"
+
+
+PS C:\Bedrift\Skript> Get-Command *Add*
+
+CommandType     Name                                               Version    Source
+-----------     ----                                               -------    ------
+Alias           Add-AppPackage                                     2.0.1.0    Appx
+Alias           Add-AppPackageVolume                               2.0.1.0    Appx
+Alias           Add-AppProvisionedPackage                          3.0        Dism
+Alias           Add-MsixPackage                                    2.0.1.0    Appx
+Alias           Add-MsixPackageVolume                              2.0.1.0    Appx
+Alias           Add-MsixVolume                                     2.0.1.0    Appx
+Alias           Add-ProvisionedAppPackage                          3.0        Dism
+Alias           Add-ProvisionedAppSharedPackageContainer           3.0        Dism
+Alias           Add-ProvisionedAppxPackage                         3.0        Dism
+Alias           Add-ProvisioningPackage                            3.0        Provisioning
+Alias           Add-TrustedProvisioningCertificate                 3.0        Provisioning
+Function        Add-BCDataCacheExtension                           1.0.0.0    BranchCache
+Function        Add-BitLockerKeyProtector                          1.0.0.0    BitLocker
+Function        Add-DnsClientDohServerAddress                      1.0.0.0    DnsClient
+Function        Add-DnsClientNrptRule                              1.0.0.0    DnsClient
+Function        Add-DtcClusterTMMapping                            1.0.0.0    MsDtc
+Function        Add-EtwTraceProvider                               1.0.0.0    EventTracingManagement
+Function        Add-InitiatorIdToMaskingSet                        2.0.0.0    Storage
+Function        Add-MpPreference                                   1.0        ConfigDefender
+Function        Add-MpPreference                                   1.0        Defender
+Function        Add-NetEventNetworkAdapter                         1.0.0.0    NetEventPacketCapture
+Function        Add-NetEventPacketCaptureProvider                  1.0.0.0    NetEventPacketCapture
+Function        Add-NetEventProvider                               1.0.0.0    NetEventPacketCapture
+Function        Add-NetEventVFPProvider                            1.0.0.0    NetEventPacketCapture
+Function        Add-NetEventVmNetworkAdapter                       1.0.0.0    NetEventPacketCapture
+Function        Add-NetEventVmSwitch                               1.0.0.0    NetEventPacketCapture
+Function        Add-NetEventVmSwitchProvider                       1.0.0.0    NetEventPacketCapture
+Function        Add-NetEventWFPCaptureProvider                     1.0.0.0    NetEventPacketCapture
+Function        Add-NetIPHttpsCertBinding                          1.0.0.0    NetworkTransition
+Function        Add-NetLbfoTeamMember                              2.0.0.0    NetLbfo
+Function        Add-NetLbfoTeamNic                                 2.0.0.0    NetLbfo
+Function        Add-NetNatExternalAddress                          1.0.0.0    NetNat
+Function        Add-NetNatStaticMapping                            1.0.0.0    NetNat
+Function        Add-NetSwitchTeamMember                            1.0.0.0    NetSwitchTeam
+Function        Add-OdbcDsn                                        1.0.0.0    Wdac
+Function        Add-PartitionAccessPath                            2.0.0.0    Storage
+Function        Add-PhysicalDisk                                   2.0.0.0    Storage
+Function        Add-Printer                                        1.1        PrintManagement
+Function        Add-PrinterDriver                                  1.1        PrintManagement
+Function        Add-PrinterPort                                    1.1        PrintManagement
+Function        Add-StorageFaultDomain                             2.0.0.0    Storage
+Function        Add-TargetPortToMaskingSet                         2.0.0.0    Storage
+Function        Add-VirtualDiskToMaskingSet                        2.0.0.0    Storage
+Function        Add-VMDirectVirtualDisk                            1.0.0.0    VMDirectStorage
+Function        Add-VpnConnection                                  2.0.0.0    VpnClient
+Function        Add-VpnConnectionRoute                             2.0.0.0    VpnClient
+Function        Add-VpnConnectionTriggerApplication                2.0.0.0    VpnClient
+Function        Add-VpnConnectionTriggerDnsConfiguration           2.0.0.0    VpnClient
+Function        Add-VpnConnectionTriggerTrustedNetwork             2.0.0.0    VpnClient
+Function        Get-DnsClientDohServerAddress                      1.0.0.0    DnsClient
+Function        Get-DnsClientServerAddress                         1.0.0.0    DnsClient
+Function        Get-NetFirewallAddressFilter                       2.0.0.0    NetSecurity
+Function        Get-NetFirewallDynamicKeywordAddress               2.0.0.0    NetSecurity
+Function        Get-NetIPAddress                                   1.0.0.0    NetTCPIP
+Function        Get-NetNatExternalAddress                          1.0.0.0    NetNat
+Function        Get-OffloadDataTransferSetting                     2.0.0.0    Storage
+Function        New-NetFirewallDynamicKeywordAddress               2.0.0.0    NetSecurity
+Function        New-NetIPAddress                                   1.0.0.0    NetTCPIP
+Function        New-VpnServerAddress                               2.0.0.0    VpnClient
+Function        Remove-DnsClientDohServerAddress                   1.0.0.0    DnsClient
+Function        Remove-NetFirewallDynamicKeywordAddress            2.0.0.0    NetSecurity
+Function        Remove-NetIPAddress                                1.0.0.0    NetTCPIP
+Function        Remove-NetNatExternalAddress                       1.0.0.0    NetNat
+Function        Remove-NetworkSwitchEthernetPortIPAddress          1.0.0.0    NetworkSwitchManager
+Function        Set-DnsClientDohServerAddress                      1.0.0.0    DnsClient
+Function        Set-DnsClientServerAddress                         1.0.0.0    DnsClient
+Function        Set-NetFirewallAddressFilter                       2.0.0.0    NetSecurity
+Function        Set-NetIPAddress                                   1.0.0.0    NetTCPIP
+Function        Set-NetworkSwitchEthernetPortIPAddress             1.0.0.0    NetworkSwitchManager
+Function        Update-NetFirewallDynamicKeywordAddress            2.0.0.0    NetSecurity
+Cmdlet          Add-AppProvisionedSharedPackageContainer           3.0        Dism
+Cmdlet          Add-AppSharedPackageContainer                      2.0.1.0    Appx
+Cmdlet          Add-AppvClientConnectionGroup                      1.0.0.0    AppvClient
+Cmdlet          Add-AppvClientPackage                              1.0.0.0    AppvClient
+Cmdlet          Add-AppvPublishingServer                           1.0.0.0    AppvClient
+Cmdlet          Add-AppxPackage                                    2.0.1.0    Appx
+Cmdlet          Add-AppxProvisionedPackage                         3.0        Dism
+Cmdlet          Add-AppxVolume                                     2.0.1.0    Appx
+Cmdlet          Add-BitsFile                                       2.0.0.0    BitsTransfer
+Cmdlet          Add-CertificateEnrollmentPolicyServer              1.0.0.0    PKI
+Cmdlet          Add-Computer                                       3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Add-Content                                        3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Add-History                                        3.0.0.0    Microsoft.PowerShell.Core
+Cmdlet          Add-JobTrigger                                     1.1.0.0    PSScheduledJob
+Cmdlet          Add-KdsRootKey                                     1.0.0.0    Kds
+Cmdlet          Add-LocalGroupMember                               1.0.0.0    Microsoft.PowerShell.LocalAccounts
+Cmdlet          Add-Member                                         3.1.0.0    Microsoft.PowerShell.Utility
+Cmdlet          Add-PSSnapin                                       3.0.0.0    Microsoft.PowerShell.Core
+Cmdlet          Add-SignerRule                                     3.0        ConfigCI
+Cmdlet          Add-Type                                           3.1.0.0    Microsoft.PowerShell.Utility
+Cmdlet          Add-WindowsCapability                              3.0        Dism
+Cmdlet          Add-WindowsDriver                                  3.0        Dism
+Cmdlet          Add-WindowsImage                                   3.0        Dism
+Cmdlet          Add-WindowsPackage                                 3.0        Dism
+Application     ssh-add.exe                                        9.5.6.5    C:\WINDOWS\System32\OpenSSH\ssh-add.exe
+
+
+PS C:\Bedrift\Skript> Get-Date -Formet "G"
+>> TerminatingError(Get-Date): "A parameter cannot be found that matches parameter name 'Formet'."
+Get-Date : A parameter cannot be found that matches parameter name 'Formet'.
+At line:1 char:10
++ Get-Date -Formet "G"
++          ~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Get-Date], ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.GetDateCommand
+Get-Date : A parameter cannot be found that matches parameter name 'Formet'.
+At line:1 char:10
++ Get-Date -Formet "G"
++          ~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Get-Date], ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,Microsoft.PowerShell.Commands.GetDateCommand
+
+PS C:\Bedrift\Skript> Get-Date -Format "G"
+12/15/2026 10:42:01 AM
+PS C:\Bedrift\Skript> Get-Date -Format "HH:mm:ss"
+10:42:06
+PS C:\Bedrift\Skript> $test = @("1", "2", "3")
+PS C:\Bedrift\Skript> foreach ($t in $test) {
+if ($t -eq "2") {"test" continue}
+"test2"}
+At line:2 char:25
++ if ($t -eq "2") {"test" continue}
++                         ~~~~~~~~
+Unexpected token 'continue' in expression or statement.
+At line:2 char:25
++ if ($t -eq "2") {"test" continue}
++                         ~~~~~~~~
+Unexpected token 'continue' in expression or statement.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+
+PS C:\Bedrift\Skript> foreach ($t in $test) {
+if ($t -eq "2") {"test"
+continue}
+"test2"}
+test2
+test
+test2
+PS C:\Bedrift\Skript> Get-Command -Module Compress-Archive
+PS C:\Bedrift\Skript> Get-Help Compress-Archive
+
+NAME
+    Compress-Archive
+
+SYNOPSIS
+    Creates a compressed archive, or zipped file, from specified files and directories.
+
+
+SYNTAX
+    Compress-Archive [-CompressionLevel <System.String>] [-Confirm <System.Management.Automation.SwitchParameter>]
+    [-DestinationPath] <System.String> [-Path] <System.String[]> [-WhatIf
+    <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+    Compress-Archive [-CompressionLevel <System.String>] [-Confirm <System.Management.Automation.SwitchParameter>]
+    [-DestinationPath] <System.String> [-Path] <System.String[]> -Update
+    <System.Management.Automation.SwitchParameter> [-WhatIf <System.Management.Automation.SwitchParameter>]
+    [<CommonParameters>]
+
+    Compress-Archive [-CompressionLevel <System.String>] [-Confirm <System.Management.Automation.SwitchParameter>]
+    [-DestinationPath] <System.String> -Force <System.Management.Automation.SwitchParameter> [-Path] <System.String[]>
+    [-WhatIf <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+    Compress-Archive [-CompressionLevel <System.String>] [-Confirm <System.Management.Automation.SwitchParameter>]
+    [-DestinationPath] <System.String> -LiteralPath <System.String[]> -Update
+    <System.Management.Automation.SwitchParameter> [-WhatIf <System.Management.Automation.SwitchParameter>]
+    [<CommonParameters>]
+
+    Compress-Archive [-CompressionLevel <System.String>] [-Confirm <System.Management.Automation.SwitchParameter>]
+    [-DestinationPath] <System.String> -Force <System.Management.Automation.SwitchParameter> -LiteralPath
+    <System.String[]> [-WhatIf <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+    Compress-Archive [-CompressionLevel <System.String>] [-Confirm <System.Management.Automation.SwitchParameter>]
+    [-DestinationPath] <System.String> -LiteralPath <System.String[]> [-WhatIf
+    <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+
+DESCRIPTION
+    The `Compress-Archive` cmdlet creates a compressed, or zipped, archive file from one or more specified files or
+    directories. An archive packages multiple files, with optional compression, into a single zipped file for easier
+    distribution and storage. An archive file can be compressed using the compression algorithm specified by the
+    **CompressionLevel** parameter.
+
+    The `Compress-Archive` cmdlet uses the **System.IO.Compression.ZipArchive** API to compress files. The API limits
+    the maximum file size to 2GB. For more information, see
+    [System.IO.Compression.ZipArchive](xref:System.IO.Compression.ZipArchive).
+
+    > [!NOTE] > The `Compress-Archive` cmdlet ignores hidden files and folders when creating or updating the > archive
+    file. > > To ensure hidden files and folders are compressed into the archive, use the .NET API instead.
+
+    Some examples use splatting to reduce the line length of the code samples. For more information, see
+    [about_Splatting](../Microsoft.PowerShell.Core/About/about_Splatting.md).
+
+
+RELATED LINKS
+    Online Version https://learn.microsoft.com/powershell/module/microsoft.powershell.archive/compress-archive?view=pow
+    ershell-5.1&WT.mc_id=ps-gethelp
+    Expand-Archive Expand-Archive.md
+    Get-ChildItem ../Microsoft.PowerShell.Management/Get-ChildItem.md
+
+REMARKS
+    To see the examples, type: "get-help Compress-Archive -examples".
+    For more information, type: "get-help Compress-Archive -detailed".
+    For technical information, type: "get-help Compress-Archive -full".
+    For online help, type: "get-help Compress-Archive -online"
+
+
+PS C:\Bedrift\Skript> Get-Alias -name ls
+
+CommandType     Name                                               Version    Source
+-----------     ----                                               -------    ------
+Alias           ls -> Get-ChildItem
+
+
+PS C:\Bedrift\Skript> $test = $(1, 2, 3)
+PS C:\Bedrift\Skript> $test.Length
+3
+PS C:\Bedrift\Skript> for ($i = 0; $i < 10; $i++) {"test"}
+At line:1 char:17
++ for ($i = 0; $i < 10; $i++) {"test"}
++                 ~
+The '<' operator is reserved for future use.
+At line:1 char:17
++ for ($i = 0; $i < 10; $i++) {"test"}
++                 ~
+The '<' operator is reserved for future use.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : RedirectionNotSupported
+
+PS C:\Bedrift\Skript> for ($i = 0; $i -lt 10; $i++)
+{
+    "test"
+}
+
+test
+test
+test
+test
+test
+test
+test
+test
+test
+test
+PS C:\Bedrift\Skript> Get-Command Remove*
+
+CommandType     Name                                               Version    Source
+-----------     ----                                               -------    ------
+Alias           Remove-AppPackage                                  2.0.1.0    Appx
+Alias           Remove-AppPackageAutoUpdateSettings                2.0.1.0    Appx
+Alias           Remove-AppPackageVolume                            2.0.1.0    Appx
+Alias           Remove-AppProvisionedPackage                       3.0        Dism
+Alias           Remove-EtwTraceSession                             1.0.0.0    EventTracingManagement
+Alias           Remove-MsixPackage                                 2.0.1.0    Appx
+Alias           Remove-MsixPackageAutoUpdateSettings               2.0.1.0    Appx
+Alias           Remove-MsixPackageVolume                           2.0.1.0    Appx
+Alias           Remove-MsixVolume                                  2.0.1.0    Appx
+Alias           Remove-ProvisionedAppPackage                       3.0        Dism
+Alias           Remove-ProvisionedAppSharedPackageContainer        3.0        Dism
+Alias           Remove-ProvisionedAppxPackage                      3.0        Dism
+Alias           Remove-ProvisioningPackage                         3.0        Provisioning
+Alias           Remove-TrustedProvisioningCertificate              3.0        Provisioning
+Function        Remove-AutologgerConfig                            1.0.0.0    EventTracingManagement
+Function        Remove-BCDataCacheExtension                        1.0.0.0    BranchCache
+Function        Remove-BitLockerKeyProtector                       1.0.0.0    BitLocker
+Function        Remove-DAEntryPointTableItem                       1.0.0.0    DirectAccessClientComponents
+Function        Remove-DnsClientDohServerAddress                   1.0.0.0    DnsClient
+Function        Remove-DnsClientNrptRule                           1.0.0.0    DnsClient
+Function        Remove-DscConfigurationDocument                    1.1        PSDesiredStateConfiguration
+Function        Remove-DtcClusterTMMapping                         1.0.0.0    MsDtc
+Function        Remove-EtwTraceProvider                            1.0.0.0    EventTracingManagement
+Function        Remove-FileShare                                   2.0.0.0    Storage
+Function        Remove-InitiatorId                                 2.0.0.0    Storage
+Function        Remove-InitiatorIdFromMaskingSet                   2.0.0.0    Storage
+Function        Remove-IscsiTargetPortal                           1.0.0.0    iSCSI
+Function        Remove-MaskingSet                                  2.0.0.0    Storage
+Function        Remove-MpBehavioralNetworkBlockingRules            1.0        ConfigDefender
+Function        Remove-MpBehavioralNetworkBlockingRules            1.0        Defender
+Function        Remove-MpPreference                                1.0        ConfigDefender
+Function        Remove-MpPreference                                1.0        Defender
+Function        Remove-MpThreat                                    1.0        ConfigDefender
+Function        Remove-MpThreat                                    1.0        Defender
+Function        Remove-NetAdapterAdvancedProperty                  2.0.0.0    NetAdapter
+Function        Remove-NetEventNetworkAdapter                      1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventPacketCaptureProvider               1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventProvider                            1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventSession                             1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventVFPProvider                         1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventVmNetworkAdapter                    1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventVmSwitch                            1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventVmSwitchProvider                    1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventWFPCaptureProvider                  1.0.0.0    NetEventPacketCapture
+Function        Remove-NetFirewallDynamicKeywordAddress            2.0.0.0    NetSecurity
+Function        Remove-NetFirewallHyperVProfile                    2.0.0.0    NetSecurity
+Function        Remove-NetFirewallHyperVRule                       2.0.0.0    NetSecurity
+Function        Remove-NetFirewallHyperVVMSetting                  2.0.0.0    NetSecurity
+Function        Remove-NetFirewallRule                             2.0.0.0    NetSecurity
+Function        Remove-NetIPAddress                                1.0.0.0    NetTCPIP
+Function        Remove-NetIPHttpsCertBinding                       1.0.0.0    NetworkTransition
+Function        Remove-NetIPHttpsConfiguration                     1.0.0.0    NetworkTransition
+Function        Remove-NetIPsecDospSetting                         2.0.0.0    NetSecurity
+Function        Remove-NetIPsecMainModeCryptoSet                   2.0.0.0    NetSecurity
+Function        Remove-NetIPsecMainModeRule                        2.0.0.0    NetSecurity
+Function        Remove-NetIPsecMainModeSA                          2.0.0.0    NetSecurity
+Function        Remove-NetIPsecPhase1AuthSet                       2.0.0.0    NetSecurity
+Function        Remove-NetIPsecPhase2AuthSet                       2.0.0.0    NetSecurity
+Function        Remove-NetIPsecQuickModeCryptoSet                  2.0.0.0    NetSecurity
+Function        Remove-NetIPsecQuickModeSA                         2.0.0.0    NetSecurity
+Function        Remove-NetIPsecRule                                2.0.0.0    NetSecurity
+Function        Remove-NetLbfoTeam                                 2.0.0.0    NetLbfo
+Function        Remove-NetLbfoTeamMember                           2.0.0.0    NetLbfo
+Function        Remove-NetLbfoTeamNic                              2.0.0.0    NetLbfo
+Function        Remove-NetNat                                      1.0.0.0    NetNat
+Function        Remove-NetNatExternalAddress                       1.0.0.0    NetNat
+Function        Remove-NetNatStaticMapping                         1.0.0.0    NetNat
+Function        Remove-NetNatTransitionConfiguration               1.0.0.0    NetworkTransition
+Function        Remove-NetNeighbor                                 1.0.0.0    NetTCPIP
+Function        Remove-NetQosPolicy                                2.0.0.0    NetQos
+Function        Remove-NetRoute                                    1.0.0.0    NetTCPIP
+Function        Remove-NetSwitchTeam                               1.0.0.0    NetSwitchTeam
+Function        Remove-NetSwitchTeamMember                         1.0.0.0    NetSwitchTeam
+Function        Remove-NetTransportFilter                          1.0.0.0    NetTCPIP
+Function        Remove-NetworkSwitchEthernetPortIPAddress          1.0.0.0    NetworkSwitchManager
+Function        Remove-NetworkSwitchVlan                           1.0.0.0    NetworkSwitchManager
+Function        Remove-OdbcDsn                                     1.0.0.0    Wdac
+Function        Remove-Partition                                   2.0.0.0    Storage
+Function        Remove-PartitionAccessPath                         2.0.0.0    Storage
+Function        Remove-PhysicalDisk                                2.0.0.0    Storage
+Function        Remove-Printer                                     1.1        PrintManagement
+Function        Remove-PrinterDriver                               1.1        PrintManagement
+Function        Remove-PrinterPort                                 1.1        PrintManagement
+Function        Remove-PrintJob                                    1.1        PrintManagement
+Function        Remove-SmbBandwidthLimit                           2.0.0.0    SmbShare
+Function        Remove-SmbClientCertificateMapping                 2.0.0.0    SmbShare
+Function        Remove-SMBComponent                                2.0.0.0    SmbShare
+Function        Remove-SmbGlobalMapping                            2.0.0.0    SmbShare
+Function        Remove-SmbMapping                                  2.0.0.0    SmbShare
+Function        Remove-SmbMultichannelConstraint                   2.0.0.0    SmbShare
+Function        Remove-SmbServerAlternativePort                    2.0.0.0    SmbShare
+Function        Remove-SmbServerCertificateMapping                 2.0.0.0    SmbShare
+Function        Remove-SmbShare                                    2.0.0.0    SmbShare
+Function        Remove-StorageBusBinding                           1.0.0.0    StorageBusCache
+Function        Remove-StorageFaultDomain                          2.0.0.0    Storage
+Function        Remove-StorageFileServer                           2.0.0.0    Storage
+Function        Remove-StorageHealthIntent                         2.0.0.0    Storage
+Function        Remove-StorageHealthSetting                        2.0.0.0    Storage
+Function        Remove-StoragePool                                 2.0.0.0    Storage
+Function        Remove-StorageTier                                 2.0.0.0    Storage
+Function        Remove-TargetPortFromMaskingSet                    2.0.0.0    Storage
+Function        Remove-VirtualDisk                                 2.0.0.0    Storage
+Function        Remove-VirtualDiskFromMaskingSet                   2.0.0.0    Storage
+Function        Remove-VMDirectVirtualDisk                         1.0.0.0    VMDirectStorage
+Function        Remove-VpnConnection                               2.0.0.0    VpnClient
+Function        Remove-VpnConnectionRoute                          2.0.0.0    VpnClient
+Function        Remove-VpnConnectionTriggerApplication             2.0.0.0    VpnClient
+Function        Remove-VpnConnectionTriggerDnsConfiguration        2.0.0.0    VpnClient
+Function        Remove-VpnConnectionTriggerTrustedNetwork          2.0.0.0    VpnClient
+Cmdlet          Remove-AppProvisionedSharedPackageContainer        3.0        Dism
+Cmdlet          Remove-AppSharedPackageContainer                   2.0.1.0    Appx
+Cmdlet          Remove-AppvClientConnectionGroup                   1.0.0.0    AppvClient
+Cmdlet          Remove-AppvClientPackage                           1.0.0.0    AppvClient
+Cmdlet          Remove-AppvPublishingServer                        1.0.0.0    AppvClient
+Cmdlet          Remove-AppxPackage                                 2.0.1.0    Appx
+Cmdlet          Remove-AppxPackageAutoUpdateSettings               2.0.1.0    Appx
+Cmdlet          Remove-AppxProvisionedPackage                      3.0        Dism
+Cmdlet          Remove-AppxVolume                                  2.0.1.0    Appx
+Cmdlet          Remove-BcdElement                                  1.0.0      Microsoft.Windows.Bcd.Cmdlets
+Cmdlet          Remove-BcdEntry                                    1.0.0      Microsoft.Windows.Bcd.Cmdlets
+Cmdlet          Remove-BitsTransfer                                2.0.0.0    BitsTransfer
+Cmdlet          Remove-CertificateEnrollmentPolicyServer           1.0.0.0    PKI
+Cmdlet          Remove-CertificateNotificationTask                 1.0.0.0    PKI
+Cmdlet          Remove-CimInstance                                 1.0.0.0    CimCmdlets
+Cmdlet          Remove-CimSession                                  1.0.0.0    CimCmdlets
+Cmdlet          Remove-CIPolicyRule                                3.0        ConfigCI
+Cmdlet          Remove-Computer                                    3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-Event                                       3.1.0.0    Microsoft.PowerShell.Utility
+Cmdlet          Remove-EventLog                                    3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-Item                                        3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-ItemProperty                                3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-Job                                         3.0.0.0    Microsoft.PowerShell.Core
+Cmdlet          Remove-JobTrigger                                  1.1.0.0    PSScheduledJob
+Cmdlet          Remove-LocalGroup                                  1.0.0.0    Microsoft.PowerShell.LocalAccounts
+Cmdlet          Remove-LocalGroupMember                            1.0.0.0    Microsoft.PowerShell.LocalAccounts
+Cmdlet          Remove-LocalUser                                   1.0.0.0    Microsoft.PowerShell.LocalAccounts
+Cmdlet          Remove-Module                                      3.0.0.0    Microsoft.PowerShell.Core
+Cmdlet          Remove-OsConfigurationDocument                     1.2.0.0    OsConfiguration
+Cmdlet          Remove-OSConfigurationScenarioDefinition           1.2.0.0    OsConfiguration
+Cmdlet          Remove-PmemDedicatedMemory                         1.0.0.0    PersistentMemory
+Cmdlet          Remove-PmemDisk                                    1.0.0.0    PersistentMemory
+Cmdlet          Remove-PSBreakpoint                                3.1.0.0    Microsoft.PowerShell.Utility
+Cmdlet          Remove-PSDrive                                     3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-PSReadLineKeyHandler                        2.0.0      PSReadLine
+Cmdlet          Remove-PSSession                                   3.0.0.0    Microsoft.PowerShell.Core
+Cmdlet          Remove-PSSnapin                                    3.0.0.0    Microsoft.PowerShell.Core
+Cmdlet          Remove-RecoveryManagementPluginAltitude            3.0        Dism
+Cmdlet          Remove-TypeData                                    3.1.0.0    Microsoft.PowerShell.Utility
+Cmdlet          Remove-Variable                                    3.1.0.0    Microsoft.PowerShell.Utility
+Cmdlet          Remove-WindowsCapability                           3.0        Dism
+Cmdlet          Remove-WindowsDriver                               3.0        Dism
+Cmdlet          Remove-WindowsImage                                3.0        Dism
+Cmdlet          Remove-WindowsPackage                              3.0        Dism
+Cmdlet          Remove-WmiObject                                   3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-WSManInstance                               3.0.0.0    Microsoft.WSMan.Management
+
+
+PS C:\Bedrift\Skript> Get-Command Remove* *file*
+
+CommandType     Name                                               Version    Source
+-----------     ----                                               -------    ------
+Function        Remove-AutologgerConfig                            1.0.0.0    EventTracingManagement
+Function        Remove-BCDataCacheExtension                        1.0.0.0    BranchCache
+Function        Remove-BitLockerKeyProtector                       1.0.0.0    BitLocker
+Function        Remove-DAEntryPointTableItem                       1.0.0.0    DirectAccessClientComponents
+Function        Remove-DnsClientDohServerAddress                   1.0.0.0    DnsClient
+Function        Remove-DnsClientNrptRule                           1.0.0.0    DnsClient
+Function        Remove-DscConfigurationDocument                    1.1        PSDesiredStateConfiguration
+Function        Remove-DtcClusterTMMapping                         1.0.0.0    MsDtc
+Function        Remove-EtwTraceProvider                            1.0.0.0    EventTracingManagement
+Function        Remove-FileShare                                   2.0.0.0    Storage
+Function        Remove-InitiatorId                                 2.0.0.0    Storage
+Function        Remove-InitiatorIdFromMaskingSet                   2.0.0.0    Storage
+Function        Remove-IscsiTargetPortal                           1.0.0.0    iSCSI
+Function        Remove-MaskingSet                                  2.0.0.0    Storage
+Function        Remove-MpBehavioralNetworkBlockingRules            1.0        ConfigDefender
+Function        Remove-MpBehavioralNetworkBlockingRules            1.0        Defender
+Function        Remove-MpPreference                                1.0        ConfigDefender
+Function        Remove-MpPreference                                1.0        Defender
+Function        Remove-MpThreat                                    1.0        ConfigDefender
+Function        Remove-MpThreat                                    1.0        Defender
+Function        Remove-NetAdapterAdvancedProperty                  2.0.0.0    NetAdapter
+Function        Remove-NetEventNetworkAdapter                      1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventPacketCaptureProvider               1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventProvider                            1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventSession                             1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventVFPProvider                         1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventVmNetworkAdapter                    1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventVmSwitch                            1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventVmSwitchProvider                    1.0.0.0    NetEventPacketCapture
+Function        Remove-NetEventWFPCaptureProvider                  1.0.0.0    NetEventPacketCapture
+Function        Remove-NetFirewallDynamicKeywordAddress            2.0.0.0    NetSecurity
+Function        Remove-NetFirewallHyperVProfile                    2.0.0.0    NetSecurity
+Function        Remove-NetFirewallHyperVRule                       2.0.0.0    NetSecurity
+Function        Remove-NetFirewallHyperVVMSetting                  2.0.0.0    NetSecurity
+Function        Remove-NetFirewallRule                             2.0.0.0    NetSecurity
+Function        Remove-NetIPAddress                                1.0.0.0    NetTCPIP
+Function        Remove-NetIPHttpsCertBinding                       1.0.0.0    NetworkTransition
+Function        Remove-NetIPHttpsConfiguration                     1.0.0.0    NetworkTransition
+Function        Remove-NetIPsecDospSetting                         2.0.0.0    NetSecurity
+Function        Remove-NetIPsecMainModeCryptoSet                   2.0.0.0    NetSecurity
+Function        Remove-NetIPsecMainModeRule                        2.0.0.0    NetSecurity
+Function        Remove-NetIPsecMainModeSA                          2.0.0.0    NetSecurity
+Function        Remove-NetIPsecPhase1AuthSet                       2.0.0.0    NetSecurity
+Function        Remove-NetIPsecPhase2AuthSet                       2.0.0.0    NetSecurity
+Function        Remove-NetIPsecQuickModeCryptoSet                  2.0.0.0    NetSecurity
+Function        Remove-NetIPsecQuickModeSA                         2.0.0.0    NetSecurity
+Function        Remove-NetIPsecRule                                2.0.0.0    NetSecurity
+Function        Remove-NetLbfoTeam                                 2.0.0.0    NetLbfo
+Function        Remove-NetLbfoTeamMember                           2.0.0.0    NetLbfo
+Function        Remove-NetLbfoTeamNic                              2.0.0.0    NetLbfo
+Function        Remove-NetNat                                      1.0.0.0    NetNat
+Function        Remove-NetNatExternalAddress                       1.0.0.0    NetNat
+Function        Remove-NetNatStaticMapping                         1.0.0.0    NetNat
+Function        Remove-NetNatTransitionConfiguration               1.0.0.0    NetworkTransition
+Function        Remove-NetNeighbor                                 1.0.0.0    NetTCPIP
+Function        Remove-NetQosPolicy                                2.0.0.0    NetQos
+Function        Remove-NetRoute                                    1.0.0.0    NetTCPIP
+Function        Remove-NetSwitchTeam                               1.0.0.0    NetSwitchTeam
+Function        Remove-NetSwitchTeamMember                         1.0.0.0    NetSwitchTeam
+Function        Remove-NetTransportFilter                          1.0.0.0    NetTCPIP
+Function        Remove-NetworkSwitchEthernetPortIPAddress          1.0.0.0    NetworkSwitchManager
+Function        Remove-NetworkSwitchVlan                           1.0.0.0    NetworkSwitchManager
+Function        Remove-OdbcDsn                                     1.0.0.0    Wdac
+Function        Remove-Partition                                   2.0.0.0    Storage
+Function        Remove-PartitionAccessPath                         2.0.0.0    Storage
+Function        Remove-PhysicalDisk                                2.0.0.0    Storage
+Function        Remove-Printer                                     1.1        PrintManagement
+Function        Remove-PrinterDriver                               1.1        PrintManagement
+Function        Remove-PrinterPort                                 1.1        PrintManagement
+Function        Remove-PrintJob                                    1.1        PrintManagement
+Function        Remove-SmbBandwidthLimit                           2.0.0.0    SmbShare
+Function        Remove-SmbClientCertificateMapping                 2.0.0.0    SmbShare
+Function        Remove-SMBComponent                                2.0.0.0    SmbShare
+Function        Remove-SmbGlobalMapping                            2.0.0.0    SmbShare
+Function        Remove-SmbMapping                                  2.0.0.0    SmbShare
+Function        Remove-SmbMultichannelConstraint                   2.0.0.0    SmbShare
+Function        Remove-SmbServerAlternativePort                    2.0.0.0    SmbShare
+Function        Remove-SmbServerCertificateMapping                 2.0.0.0    SmbShare
+Function        Remove-SmbShare                                    2.0.0.0    SmbShare
+Function        Remove-StorageBusBinding                           1.0.0.0    StorageBusCache
+Function        Remove-StorageFaultDomain                          2.0.0.0    Storage
+Function        Remove-StorageFileServer                           2.0.0.0    Storage
+Function        Remove-StorageHealthIntent                         2.0.0.0    Storage
+Function        Remove-StorageHealthSetting                        2.0.0.0    Storage
+Function        Remove-StoragePool                                 2.0.0.0    Storage
+Function        Remove-StorageTier                                 2.0.0.0    Storage
+Function        Remove-TargetPortFromMaskingSet                    2.0.0.0    Storage
+Function        Remove-VirtualDisk                                 2.0.0.0    Storage
+Function        Remove-VirtualDiskFromMaskingSet                   2.0.0.0    Storage
+Function        Remove-VMDirectVirtualDisk                         1.0.0.0    VMDirectStorage
+Function        Remove-VpnConnection                               2.0.0.0    VpnClient
+Function        Remove-VpnConnectionRoute                          2.0.0.0    VpnClient
+Function        Remove-VpnConnectionTriggerApplication             2.0.0.0    VpnClient
+Function        Remove-VpnConnectionTriggerDnsConfiguration        2.0.0.0    VpnClient
+Function        Remove-VpnConnectionTriggerTrustedNetwork          2.0.0.0    VpnClient
+Cmdlet          Remove-AppProvisionedSharedPackageContainer        3.0        Dism
+Cmdlet          Remove-AppSharedPackageContainer                   2.0.1.0    Appx
+Cmdlet          Remove-AppvClientConnectionGroup                   1.0.0.0    AppvClient
+Cmdlet          Remove-AppvClientPackage                           1.0.0.0    AppvClient
+Cmdlet          Remove-AppvPublishingServer                        1.0.0.0    AppvClient
+Cmdlet          Remove-AppxPackage                                 2.0.1.0    Appx
+Cmdlet          Remove-AppxPackageAutoUpdateSettings               2.0.1.0    Appx
+Cmdlet          Remove-AppxProvisionedPackage                      3.0        Dism
+Cmdlet          Remove-AppxVolume                                  2.0.1.0    Appx
+Cmdlet          Remove-BcdElement                                  1.0.0      Microsoft.Windows.Bcd.Cmdlets
+Cmdlet          Remove-BcdEntry                                    1.0.0      Microsoft.Windows.Bcd.Cmdlets
+Cmdlet          Remove-BitsTransfer                                2.0.0.0    BitsTransfer
+Cmdlet          Remove-CertificateEnrollmentPolicyServer           1.0.0.0    PKI
+Cmdlet          Remove-CertificateNotificationTask                 1.0.0.0    PKI
+Cmdlet          Remove-CimInstance                                 1.0.0.0    CimCmdlets
+Cmdlet          Remove-CimSession                                  1.0.0.0    CimCmdlets
+Cmdlet          Remove-CIPolicyRule                                3.0        ConfigCI
+Cmdlet          Remove-Computer                                    3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-Event                                       3.1.0.0    Microsoft.PowerShell.Utility
+Cmdlet          Remove-EventLog                                    3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-Item                                        3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-ItemProperty                                3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-Job                                         3.0.0.0    Microsoft.PowerShell.Core
+Cmdlet          Remove-JobTrigger                                  1.1.0.0    PSScheduledJob
+Cmdlet          Remove-LocalGroup                                  3.0.0.0    Microsoft.PowerShell.LocalAccounts
+Cmdlet          Remove-LocalGroupMember                            3.0.0.0    Microsoft.PowerShell.LocalAccounts
+Cmdlet          Remove-LocalUser                                   3.0.0.0    Microsoft.PowerShell.LocalAccounts
+Cmdlet          Remove-OsConfigurationDocument                     1.2.0.0    OsConfiguration
+Cmdlet          Remove-OSConfigurationScenarioDefinition           1.2.0.0    OsConfiguration
+Cmdlet          Remove-PmemDedicatedMemory                         1.0.0.0    PersistentMemory
+Cmdlet          Remove-PmemDisk                                    1.0.0.0    PersistentMemory
+Cmdlet          Remove-PSBreakpoint                                3.1.0.0    Microsoft.PowerShell.Utility
+Cmdlet          Remove-PSDrive                                     3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-PSReadLineKeyHandler                        0.0        PSReadLine
+Cmdlet          Remove-RecoveryManagementPluginAltitude            3.0        Dism
+Cmdlet          Remove-TypeData                                    3.1.0.0    Microsoft.PowerShell.Utility
+Cmdlet          Remove-Variable                                    3.1.0.0    Microsoft.PowerShell.Utility
+Cmdlet          Remove-WindowsCapability                           3.0        Dism
+Cmdlet          Remove-WindowsDriver                               3.0        Dism
+Cmdlet          Remove-WindowsImage                                3.0        Dism
+Cmdlet          Remove-WindowsPackage                              3.0        Dism
+Cmdlet          Remove-WmiObject                                   3.1.0.0    Microsoft.PowerShell.Management
+Cmdlet          Remove-WSManInstance                               3.0.0.0    Microsoft.WSMan.Management
+
+
+PS C:\Bedrift\Skript> Get-Help Remove-Item
+
+NAME
+    Remove-Item
+
+SYNOPSIS
+    Deletes the specified items.
+
+
+SYNTAX
+    Remove-Item [-Confirm <System.Management.Automation.SwitchParameter>] [-Credential
+    <System.Management.Automation.PSCredential>] [-DeleteKey <System.Management.Automation.SwitchParameter>] [-Exclude
+    <System.String[]>] [-Filter <System.String>] [-Force <System.Management.Automation.SwitchParameter>] [-Include
+    <System.String[]>] [-Recurse <System.Management.Automation.SwitchParameter>] [-Stream <System.String[]>]
+    [-UseTransaction <System.Management.Automation.SwitchParameter>] [-WhatIf
+    <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+    Remove-Item [-Confirm <System.Management.Automation.SwitchParameter>] [-Credential
+    <System.Management.Automation.PSCredential>] [-DeleteKey <System.Management.Automation.SwitchParameter>] [-Exclude
+    <System.String[]>] [-Filter <System.String>] [-Force <System.Management.Automation.SwitchParameter>] [-Include
+    <System.String[]>] [-Recurse <System.Management.Automation.SwitchParameter>] [-Stream <System.String[]>]
+    [-UseTransaction <System.Management.Automation.SwitchParameter>] [-WhatIf
+    <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+    Remove-Item [-Confirm <System.Management.Automation.SwitchParameter>] [-Credential
+    <System.Management.Automation.PSCredential>] [-DeleteKey <System.Management.Automation.SwitchParameter>] [-Exclude
+    <System.String[]>] [-Filter <System.String>] [-Force <System.Management.Automation.SwitchParameter>] [-Include
+    <System.String[]>] [-Recurse <System.Management.Automation.SwitchParameter>] [-Stream <System.String[]>]
+    [-UseTransaction <System.Management.Automation.SwitchParameter>] [-WhatIf
+    <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+    Remove-Item [-Confirm <System.Management.Automation.SwitchParameter>] [-Credential
+    <System.Management.Automation.PSCredential>] [-DeleteKey <System.Management.Automation.SwitchParameter>] [-Exclude
+    <System.String[]>] [-Filter <System.String>] [-Force <System.Management.Automation.SwitchParameter>] [-Include
+    <System.String[]>] [-Recurse <System.Management.Automation.SwitchParameter>] [-Stream <System.String[]>]
+    [-UseTransaction <System.Management.Automation.SwitchParameter>] [-WhatIf
+    <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+    Remove-Item [-Confirm <System.Management.Automation.SwitchParameter>] [-Credential
+    <System.Management.Automation.PSCredential>] [-DeleteKey <System.Management.Automation.SwitchParameter>] [-Exclude
+    <System.String[]>] [-Filter <System.String>] [-Force <System.Management.Automation.SwitchParameter>] [-Include
+    <System.String[]>] [-Recurse <System.Management.Automation.SwitchParameter>] [-Stream <System.String[]>]
+    [-UseTransaction <System.Management.Automation.SwitchParameter>] [-WhatIf
+    <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+    Remove-Item [-Confirm <System.Management.Automation.SwitchParameter>] [-Credential
+    <System.Management.Automation.PSCredential>] [-DeleteKey <System.Management.Automation.SwitchParameter>] [-Exclude
+    <System.String[]>] [-Filter <System.String>] [-Force <System.Management.Automation.SwitchParameter>] [-Include
+    <System.String[]>] [-Recurse <System.Management.Automation.SwitchParameter>] [-Stream <System.String[]>]
+    [-UseTransaction <System.Management.Automation.SwitchParameter>] [-WhatIf
+    <System.Management.Automation.SwitchParameter>] [<CommonParameters>]
+
+
+DESCRIPTION
+    The `Remove-Item` cmdlet deletes one or more items. Because it's supported by many providers, it can delete many
+    different types of items, including files, folders, registry keys, variables, aliases, and functions.
+
+
+RELATED LINKS
+    Online Version https://learn.microsoft.com/powershell/module/microsoft.powershell.management/remove-item?view=power
+    shell-5.1&WT.mc_id=ps-gethelp
+    Clear-Item Clear-Item.md
+    Copy-Item Copy-Item.md
+    Get-Item Get-Item.md
+    Invoke-Item Invoke-Item.md
+    Move-Item Move-Item.md
+    New-Item New-Item.md
+    Remove-ItemProperty Remove-ItemProperty.md
+    Rename-Item Rename-Item.md
+    Set-Item Set-Item.md
+    about_Providers ../Microsoft.PowerShell.Core/About/about_Providers.md
+    about_Preference_Variables ../Microsoft.PowerShell.Core/About/about_Preference_Variables.md#confirmpreference
+    about_Functions_CmdletBindingAttribute
+    ../Microsoft.PowerShell.Core/About/about_Functions_CmdletBindingAttribute.md#confirmimpact
+
+REMARKS
+    To see the examples, type: "get-help Remove-Item -examples".
+    For more information, type: "get-help Remove-Item -detailed".
+    For technical information, type: "get-help Remove-Item -full".
+    For online help, type: "get-help Remove-Item -online"
+
+
+PS C:\Bedrift\Skript> Get-Help Register-ScheduledTask
+
+NAME
+    Register-ScheduledTask
+
+SYNOPSIS
+    Registers a scheduled task definition on a local computer.
+
+
+SYNTAX
+    Register-ScheduledTask [-Action] <CimInstance[]> [-AsJob <SwitchParameter>] [-CimSession <CimSession[]>] [[-Description] <String>] [-Force <SwitchParameter>] [[-Password] <String>] [[-RunLevel]
+    <RunLevelEnum>] [[-Settings] <CimInstance>] [-TaskName] <String> [[-TaskPath] <String>] [-ThrottleLimit <Int32>] [[-Trigger] <CimInstance[]>] [[-User] <String>] [<CommonParameters>]
+
+    Register-ScheduledTask [-AsJob <SwitchParameter>] [-CimSession <CimSession[]>] [-Force <SwitchParameter>] [[-Password] <String>] [-TaskName] <String> [[-TaskPath] <String>] [-ThrottleLimit <Int32>]
+    [[-User] <String>] [-Xml] <String> [<CommonParameters>]
+
+    Register-ScheduledTask [-Action] <CimInstance[]> [-AsJob <SwitchParameter>] [-CimSession <CimSession[]>] [[-Description] <String>] [-Force <SwitchParameter>] [[-Principal] <CimInstance>] [[-Settings]
+    <CimInstance>] [-TaskName] <String> [[-TaskPath] <String>] [-ThrottleLimit <Int32>] [[-Trigger] <CimInstance[]>] [<CommonParameters>]
+
+    Register-ScheduledTask [-AsJob <SwitchParameter>] [-CimSession <CimSession[]>] [-Force <SwitchParameter>] [-InputObject] <CimInstance> [[-Password] <String>] [[-TaskPath] <String>] [-ThrottleLimit <Int32>]
+    [[-User] <String>] [<CommonParameters>]
+
+
+DESCRIPTION
+    The **Register-ScheduledTask** cmdlet registers a scheduled task definition on a local computer.
+
+    You can register a task to run executable files (`.exe` and `.com`), batch files (`.bat` and `.cmd`), or any registered file type. However, this cmdlet does not check whether the file you intend it to run
+    is compatible with your version, edition, or platform specialization of Windows.
+
+
+RELATED LINKS
+    Online Version https://learn.microsoft.com/powershell/module/scheduledtasks/register-scheduledtask?view=windowsserver2025-ps&wt.mc_id=ps-gethelp
+    Disable-ScheduledTask ./Disable-ScheduledTask.md
+    Enable-ScheduledTask ./Enable-ScheduledTask.md
+    Export-ScheduledTask ./Export-ScheduledTask.md
+    Get-ScheduledTask ./Get-ScheduledTask.md
+    New-ScheduledTask ./New-ScheduledTask.md
+    Set-ScheduledTask ./Set-ScheduledTask.md
+    Start-ScheduledTask ./Start-ScheduledTask.md
+    Stop-ScheduledTask ./Stop-ScheduledTask.md
+    Unregister-ScheduledTask ./Unregister-ScheduledTask.md
+
+REMARKS
+    To see the examples, type: "get-help Register-ScheduledTask -examples".
+    For more information, type: "get-help Register-ScheduledTask -detailed".
+    For technical information, type: "get-help Register-ScheduledTask -full".
+    For online help, type: "get-help Register-ScheduledTask -online"
+
+
