@@ -1,0 +1,429 @@
+14:23:08 - OK - Zip fil fjernet: Backup_2026-12-15_1420.zip
+
+14:23:48 - OK - Made backup
+
+14:24:04 - OK - Made backup
+14:24:04 - OK - Zip fil fjernet: Backup_2026-12-15_1421.zip
+
+14:25:24 - OK - Made backup
+14:25:24 - OK - Zip fil fjernet: Backup_2026-12-15_1422.zip
+226226226
+14:27:09 - OK - Made backup
+14:27:09 - OK - Zip fil fjernet: Backup_2026-12-15_1423.zip
+Backup file: Backup_2026-12-15_1424.zip - size: 226 bytes
+Backup file: Backup_2026-12-15_1425.zip - size: 226 bytes
+Backup file: Backup_2026-12-15_1427.zip - size: 226 bytes
+
+14:34:34 - OK - Made backup
+14:34:34 - OK - Zip fil fjernet: Backup_2026-12-15_1424.zip
+Backup file: Backup_2026-12-15_1425.zip - size: 226 bytes
+Backup file: Backup_2026-12-15_1427.zip - size: 226 bytes
+Backup file: Backup_2026-12-15_1434.zip - size: 226 bytes
+
+14:34:54 - OK - Made backup
+Backup file: Backup_2026-12-15_1425.zip - size: 226 bytes
+Backup file: Backup_2026-12-15_1427.zip - size: 226 bytes
+Backup file: Backup_2026-12-15_1434.zip - size: 226 bytes
+
+14:50:21 - OK - Made backup
+14:50:21 - OK - Zip fil fjernet: Backup_2026-12-15_1425.zip
+Backup file: Backup_2026-12-15_1427.zip - size: 226 bytes
+Backup file: Backup_2026-12-15_1434.zip - size: 226 bytes
+Backup file: Backup_2026-12-15_1450.zip - size: 1072 bytes
+
+15:31:38 - OK - Made backup
+15:31:38 - OK - Zip fil fjernet: Backup_2026-12-15_1427.zip
+Backup file: Backup_2026-12-15_1434.zip - size: 226 bytes
+Backup file: Backup_2026-12-15_1450.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_1531.zip - size: 1072 bytes
+
+16:31:38 - OK - Made backup
+16:31:38 - OK - Zip fil fjernet: Backup_2026-12-15_1434.zip
+Backup file: Backup_2026-12-15_1450.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_1531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_1631.zip - size: 1072 bytes
+
+17:31:38 - OK - Made backup
+17:31:38 - OK - Zip fil fjernet: Backup_2026-12-15_1450.zip
+Backup file: Backup_2026-12-15_1531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_1631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_1731.zip - size: 1072 bytes
+
+18:31:37 - OK - Made backup
+18:31:38 - OK - Zip fil fjernet: Backup_2026-12-15_1531.zip
+Backup file: Backup_2026-12-15_1631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_1731.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_1831.zip - size: 1072 bytes
+
+19:31:38 - OK - Made backup
+19:31:38 - OK - Zip fil fjernet: Backup_2026-12-15_1631.zip
+Backup file: Backup_2026-12-15_1731.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_1831.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_1931.zip - size: 1072 bytes
+
+20:31:38 - OK - Made backup
+20:31:38 - OK - Zip fil fjernet: Backup_2026-12-15_1731.zip
+Backup file: Backup_2026-12-15_1831.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_1931.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_2031.zip - size: 1072 bytes
+
+21:31:38 - OK - Made backup
+21:31:38 - OK - Zip fil fjernet: Backup_2026-12-15_1831.zip
+Backup file: Backup_2026-12-15_1931.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_2031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_2131.zip - size: 1072 bytes
+
+22:31:37 - OK - Made backup
+22:31:37 - OK - Zip fil fjernet: Backup_2026-12-15_1931.zip
+Backup file: Backup_2026-12-15_2031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_2131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_2231.zip - size: 1072 bytes
+
+23:31:38 - OK - Made backup
+23:31:38 - OK - Zip fil fjernet: Backup_2026-12-15_2031.zip
+Backup file: Backup_2026-12-15_2131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_2231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_2331.zip - size: 1072 bytes
+
+00:31:37 - OK - Made backup
+00:31:38 - OK - Zip fil fjernet: Backup_2026-12-15_2131.zip
+Backup file: Backup_2026-12-15_2231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-15_2331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0031.zip - size: 1072 bytes
+
+01:31:38 - OK - Made backup
+01:31:38 - OK - Zip fil fjernet: Backup_2026-12-15_2231.zip
+Backup file: Backup_2026-12-15_2331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0131.zip - size: 1072 bytes
+
+02:31:37 - OK - Made backup
+02:31:37 - OK - Zip fil fjernet: Backup_2026-12-15_2331.zip
+Backup file: Backup_2026-12-16_0031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0231.zip - size: 1072 bytes
+
+03:31:38 - OK - Made backup
+03:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_0031.zip
+Backup file: Backup_2026-12-16_0131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0331.zip - size: 1072 bytes
+
+04:31:38 - OK - Made backup
+04:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_0131.zip
+Backup file: Backup_2026-12-16_0231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0431.zip - size: 1072 bytes
+
+05:31:38 - OK - Made backup
+05:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_0231.zip
+Backup file: Backup_2026-12-16_0331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0431.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0531.zip - size: 1072 bytes
+
+06:31:38 - OK - Made backup
+06:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_0331.zip
+Backup file: Backup_2026-12-16_0431.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0631.zip - size: 1072 bytes
+
+07:31:38 - OK - Made backup
+07:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_0431.zip
+Backup file: Backup_2026-12-16_0531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0731.zip - size: 1072 bytes
+
+08:31:38 - OK - Made backup
+08:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_0531.zip
+Backup file: Backup_2026-12-16_0631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0731.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0831.zip - size: 1072 bytes
+
+09:31:38 - OK - Made backup
+09:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_0631.zip
+Backup file: Backup_2026-12-16_0731.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0831.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0931.zip - size: 1072 bytes
+
+10:31:41 - OK - Made backup
+10:31:42 - OK - Zip fil fjernet: Backup_2026-12-16_0731.zip
+Backup file: Backup_2026-12-16_0831.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_0931.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1031.zip - size: 1072 bytes
+
+11:31:38 - OK - Made backup
+11:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_0831.zip
+Backup file: Backup_2026-12-16_0931.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1131.zip - size: 1072 bytes
+
+12:31:38 - OK - Made backup
+12:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_0931.zip
+Backup file: Backup_2026-12-16_1031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1231.zip - size: 1072 bytes
+
+13:31:38 - OK - Made backup
+13:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_1031.zip
+Backup file: Backup_2026-12-16_1131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1331.zip - size: 1072 bytes
+
+14:31:38 - OK - Made backup
+14:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_1131.zip
+Backup file: Backup_2026-12-16_1231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1431.zip - size: 1072 bytes
+
+15:31:38 - OK - Made backup
+15:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_1231.zip
+Backup file: Backup_2026-12-16_1331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1431.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1531.zip - size: 1072 bytes
+
+16:31:37 - OK - Made backup
+16:31:37 - OK - Zip fil fjernet: Backup_2026-12-16_1331.zip
+Backup file: Backup_2026-12-16_1431.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1631.zip - size: 1072 bytes
+
+17:31:38 - OK - Made backup
+17:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_1431.zip
+Backup file: Backup_2026-12-16_1531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1731.zip - size: 1072 bytes
+
+18:31:38 - OK - Made backup
+18:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_1531.zip
+Backup file: Backup_2026-12-16_1631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1731.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1831.zip - size: 1072 bytes
+
+19:31:38 - OK - Made backup
+19:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_1631.zip
+Backup file: Backup_2026-12-16_1731.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1831.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1931.zip - size: 1072 bytes
+
+20:31:38 - OK - Made backup
+20:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_1731.zip
+Backup file: Backup_2026-12-16_1831.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_1931.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_2031.zip - size: 1072 bytes
+
+21:31:38 - OK - Made backup
+21:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_1831.zip
+Backup file: Backup_2026-12-16_1931.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_2031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_2131.zip - size: 1072 bytes
+
+22:31:38 - OK - Made backup
+22:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_1931.zip
+Backup file: Backup_2026-12-16_2031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_2131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_2231.zip - size: 1072 bytes
+
+23:31:38 - OK - Made backup
+23:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_2031.zip
+Backup file: Backup_2026-12-16_2131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_2231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_2331.zip - size: 1072 bytes
+
+00:31:37 - OK - Made backup
+00:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_2131.zip
+Backup file: Backup_2026-12-16_2231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-16_2331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0031.zip - size: 1072 bytes
+
+01:31:38 - OK - Made backup
+01:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_2231.zip
+Backup file: Backup_2026-12-16_2331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0131.zip - size: 1072 bytes
+
+02:31:37 - OK - Made backup
+02:31:38 - OK - Zip fil fjernet: Backup_2026-12-16_2331.zip
+Backup file: Backup_2026-12-17_0031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0231.zip - size: 1072 bytes
+
+03:31:38 - OK - Made backup
+03:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_0031.zip
+Backup file: Backup_2026-12-17_0131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0331.zip - size: 1072 bytes
+
+04:31:38 - OK - Made backup
+04:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_0131.zip
+Backup file: Backup_2026-12-17_0231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0431.zip - size: 1072 bytes
+
+05:31:38 - OK - Made backup
+05:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_0231.zip
+Backup file: Backup_2026-12-17_0331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0431.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0531.zip - size: 1072 bytes
+
+06:31:38 - OK - Made backup
+06:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_0331.zip
+Backup file: Backup_2026-12-17_0431.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0631.zip - size: 1072 bytes
+
+07:31:38 - OK - Made backup
+07:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_0431.zip
+Backup file: Backup_2026-12-17_0531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0731.zip - size: 1072 bytes
+
+08:31:38 - OK - Made backup
+08:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_0531.zip
+Backup file: Backup_2026-12-17_0631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0731.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0831.zip - size: 1072 bytes
+
+09:31:38 - OK - Made backup
+09:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_0631.zip
+Backup file: Backup_2026-12-17_0731.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0831.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0931.zip - size: 1072 bytes
+
+10:31:38 - OK - Made backup
+10:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_0731.zip
+Backup file: Backup_2026-12-17_0831.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_0931.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1031.zip - size: 1072 bytes
+
+11:31:38 - OK - Made backup
+11:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_0831.zip
+Backup file: Backup_2026-12-17_0931.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1131.zip - size: 1072 bytes
+
+12:31:38 - OK - Made backup
+12:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_0931.zip
+Backup file: Backup_2026-12-17_1031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1231.zip - size: 1072 bytes
+
+13:31:38 - OK - Made backup
+13:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_1031.zip
+Backup file: Backup_2026-12-17_1131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1331.zip - size: 1072 bytes
+
+14:31:38 - OK - Made backup
+14:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_1131.zip
+Backup file: Backup_2026-12-17_1231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1431.zip - size: 1072 bytes
+
+15:31:38 - OK - Made backup
+15:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_1231.zip
+Backup file: Backup_2026-12-17_1331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1431.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1531.zip - size: 1072 bytes
+
+16:31:37 - OK - Made backup
+16:31:37 - OK - Zip fil fjernet: Backup_2026-12-17_1331.zip
+Backup file: Backup_2026-12-17_1431.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1631.zip - size: 1072 bytes
+
+17:31:38 - OK - Made backup
+17:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_1431.zip
+Backup file: Backup_2026-12-17_1531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1731.zip - size: 1072 bytes
+
+18:31:38 - OK - Made backup
+18:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_1531.zip
+Backup file: Backup_2026-12-17_1631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1731.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1831.zip - size: 1072 bytes
+
+19:31:38 - OK - Made backup
+19:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_1631.zip
+Backup file: Backup_2026-12-17_1731.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1831.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1931.zip - size: 1072 bytes
+
+20:31:38 - OK - Made backup
+20:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_1731.zip
+Backup file: Backup_2026-12-17_1831.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_1931.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_2031.zip - size: 1072 bytes
+
+21:31:38 - OK - Made backup
+21:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_1831.zip
+Backup file: Backup_2026-12-17_1931.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_2031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_2131.zip - size: 1072 bytes
+
+22:31:37 - OK - Made backup
+22:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_1931.zip
+Backup file: Backup_2026-12-17_2031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_2131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_2231.zip - size: 1072 bytes
+
+23:31:38 - OK - Made backup
+23:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_2031.zip
+Backup file: Backup_2026-12-17_2131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_2231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_2331.zip - size: 1072 bytes
+
+00:31:38 - OK - Made backup
+00:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_2131.zip
+Backup file: Backup_2026-12-17_2231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-17_2331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0031.zip - size: 1072 bytes
+
+01:31:38 - OK - Made backup
+01:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_2231.zip
+Backup file: Backup_2026-12-17_2331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0131.zip - size: 1072 bytes
+
+02:31:38 - OK - Made backup
+02:31:38 - OK - Zip fil fjernet: Backup_2026-12-17_2331.zip
+Backup file: Backup_2026-12-18_0031.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0231.zip - size: 1072 bytes
+
+03:31:38 - OK - Made backup
+03:31:38 - OK - Zip fil fjernet: Backup_2026-12-18_0031.zip
+Backup file: Backup_2026-12-18_0131.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0331.zip - size: 1072 bytes
+
+04:31:38 - OK - Made backup
+04:31:38 - OK - Zip fil fjernet: Backup_2026-12-18_0131.zip
+Backup file: Backup_2026-12-18_0231.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0431.zip - size: 1072 bytes
+
+05:31:38 - OK - Made backup
+05:31:38 - OK - Zip fil fjernet: Backup_2026-12-18_0231.zip
+Backup file: Backup_2026-12-18_0331.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0431.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0531.zip - size: 1072 bytes
+
+06:31:38 - OK - Made backup
+06:31:38 - OK - Zip fil fjernet: Backup_2026-12-18_0331.zip
+Backup file: Backup_2026-12-18_0431.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0631.zip - size: 1072 bytes
+
+07:31:38 - OK - Made backup
+07:31:38 - OK - Zip fil fjernet: Backup_2026-12-18_0431.zip
+Backup file: Backup_2026-12-18_0531.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0731.zip - size: 1072 bytes
+
+08:31:38 - OK - Made backup
+08:31:38 - OK - Zip fil fjernet: Backup_2026-12-18_0531.zip
+Backup file: Backup_2026-12-18_0631.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0731.zip - size: 1072 bytes
+Backup file: Backup_2026-12-18_0831.zip - size: 1072 bytes
+
